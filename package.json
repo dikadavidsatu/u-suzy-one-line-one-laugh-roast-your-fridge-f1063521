@@ -1,0 +1,1 @@
+{"description":"Prints a single one-line roast of your fridge to entry.txt for make.fun's One Line, One Laugh: Roast Your Fridge bounty.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"u-suzy-one-line-one-laugh-roast-your-fridge-f1063521","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
